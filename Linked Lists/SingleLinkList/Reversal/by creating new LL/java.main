@@ -1,1 +1,7 @@
+// create a new LL and insert every node from fronth  
+//Suppose we have 10 -> 20 -> 30 -> null
 
+Iteration	    New node	       New linked list
+1	              10	           10 -> null
+2	              20	           20 -> 10 -> null
+3	              30	           30 -> 20 -> 10 -> null
