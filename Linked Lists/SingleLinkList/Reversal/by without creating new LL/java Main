@@ -1,0 +1,26 @@
+// We'll use 3 references: prev, curr, and next
+static Node reverse(Node head) {
+
+    Node prev = null;
+    Node curr = head;
+
+    while (curr != null) {
+
+        // Store the reference of the next node
+        // so we don't lose the remaining linked list
+        Node next = curr.next;
+
+        // Change curr.next to point to the previous node
+        // instead of the next node
+        curr.next = prev;
+
+        // Move prev one node forward (to the current node)
+        prev = curr;
+
+        // Move curr one node forward (using the saved next reference)
+        curr = next;
+    }
+
+    // prev now points to the new head of the reversed linked list
+    return prev;
+}
