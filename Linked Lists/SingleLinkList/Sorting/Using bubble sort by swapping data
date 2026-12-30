@@ -1,0 +1,28 @@
+static Node bubbleSort(Node head) {
+
+    if (head == null){
+    return null;
+    }
+    
+    boolean swapped;
+    do {
+        swapped = false;
+        Node temp = head;
+
+        while (temp.next != null) {
+            if (temp.data > temp.next.data) {
+
+                int t = temp.data;
+                temp.data = temp.next.data;
+                temp.next.data = t;
+
+                swapped = true;
+            }
+
+            temp = temp.next;
+        }
+
+    } while (swapped);
+
+    return head;
+}
